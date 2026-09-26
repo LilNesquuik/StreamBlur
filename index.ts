@@ -23,7 +23,7 @@ function unblur(e: MouseEvent) {
 
 export default definePlugin({
     name: "StreamBlur",
-    description: "Floute les MP que tu ouvres pendant que tu streames, clique pour les afficher.",
+    description: "Blurs DMs you open while streaming, click to reveal them.",
     authors: [{ name: "LilNesquuik", id: 542790005219655687n }],
     managedStyle,
 

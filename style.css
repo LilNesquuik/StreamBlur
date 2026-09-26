@@ -10,7 +10,7 @@
 }
 
 .vc-stream-blur main[class*="chatContent"]::after {
-    content: "Stream en cours · clique pour afficher";
+    content: "Streaming · click to reveal";
     position: absolute;
     inset: 0;
     z-index: 100;

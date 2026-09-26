@@ -1,11 +1,11 @@
 # StreamBlur
 
-Plugin [Vencord](https://vencord.dev) : quand tu ouvres un MP pendant que tu streames, toute la conversation est floutée. Clique dessus pour l'afficher. Le flou revient à chaque changement de conversation.
+A [Vencord](https://vencord.dev) plugin. When you open a DM while streaming, the whole conversation is blurred. Click it to reveal it. The blur comes back every time you switch conversations.
 
 ## Installation
 
 ```sh
 cd Vencord/src/userplugins
-git clone <url-du-repo> streamBlur
+git clone https://github.com/LilNesquuik/StreamBlur streamBlur
 cd ../.. && pnpm build
 ```
